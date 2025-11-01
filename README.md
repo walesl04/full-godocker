@@ -10,7 +10,8 @@ Docker hub:
 
 <br />
 Running:
-```
+
+```sh
 $ docker run walesl04/fullcycle
 ```
 
